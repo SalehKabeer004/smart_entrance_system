@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Entrance System</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- <img id="vector" src="./assets/images/smart-entrance-vector.png" alt=""> -->
+        <h1>Smart Entrance System</h1>
+        <div class="iner-container">
+            <h2>Enter Student Details</h2>
+            <hr>
+            <div class="field">
+                <h5 class="label">Age:</h5>
+                <input type="number" id="age" required min="1">
+            </div>
+
+            <div class="field">
+                <h5 class="label">Admit Card:</h5>
+                <input type="radio" name="admit" value="yes"> Yes
+                <input type="radio" name="admit" value="no"> No
+            </div>
+
+            <div class="field">
+                <h5 class="label">Fee Paid:</h5>
+                <input type="radio" name="fee" value="yes"> Yes
+                <input type="radio" name="fee" value="no"> No
+            </div>
+
+            <div class="field">
+                <h5 class="label">Late Minutes:</h5>
+                <input type="number" id="late-minutes" min="0">
+            </div>
+
+            <div class="field">
+                <h5 class="label">Warning Counts:</h5>
+                <input type="number" id="warning-counts" min="0">
+            </div>
+            <hr>
+            <button id="submit" onclick="checkEntry()">Check Entry</button>
+        </div>
+        <div class="iner-container">
+            <h2>Entry Results</h2>
+            <hr>
+            <div id="result-box"></div>
+            <div id="warning-box"></div>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+
+</html>

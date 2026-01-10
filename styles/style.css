@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+h1,
+h2 {
+    font-size: clamp(22px, 4vw, 32px);
+    color: blue;
+}
+
+.container {
+    margin: auto;
+    height: 100vh;
+    min-height: fit-content;
+    max-width: 1000px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #dedaff;
+    color: #111;
+    background-image: url(/assets/images/smart-entrance-vector.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center right;
+}
+
+.iner-container {
+    background-color: #ffffffc5;
+    padding: 32px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.field input {
+    min-width: 10px;
+    border: none;
+    border-radius: 4px;
+    height: 30px;
+    outline: none;
+}
+
+.label {
+    width: 140px;
+}
+
+#submit {
+    color: #fff;
+    background-color: blue;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    max-width: 120px;
+    cursor: pointer;
+}
+
+.success,
+.denied,
+.warning {
+    padding: 16px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.success {
+    border: 2px solid green;
+    background-color: rgba(0, 255, 0, 0.205);
+    color: green;
+}
+
+.denied {
+    border: 2px solid red;
+    background-color: rgba(255, 0, 0, 0.205);
+    color: red;
+}
+
+.warning {
+    border: 2px solid yellow;
+    background-color: rgba(255, 251, 0, 0.205);
+    color: rgb(0, 0, 0);
+}
